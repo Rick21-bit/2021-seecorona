@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>seecorona - covid 19 heatmap</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>seecorona</h1>
+        <p>covid 19 effect around the world</p>
+    </header>
+
+    <main class="main">
+        <div id="map"></div>
+        <div id="loading" class="loading">loading data...</div>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script src="src/fallback.js"></script>
+    <script src="src/api.js"></script>
+    <script src="src/map.js"></script>
+    <script src="src/app.js"></script>
+</body>
+</html>
